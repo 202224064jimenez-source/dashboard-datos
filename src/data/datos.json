@@ -1,0 +1,45 @@
+
+[
+  {
+    "id": 1,
+    "mes": "Enero",
+    "categoria": "Tecnología",
+    "ventas": 5000,
+    "unidades": 30
+  },
+  {
+    "id": 2,
+    "mes": "Febrero",
+    "categoria": "Accesorios",
+    "ventas": 3500,
+    "unidades": 25
+  },
+  {
+    "id": 3,
+    "mes": "Marzo",
+    "categoria": "Tecnología",
+    "ventas": 4500,
+    "unidades": 28
+  },
+  {
+    "id": 4,
+    "mes": "Abril",
+    "categoria": "Muebles",
+    "ventas": 6000,
+    "unidades": 32
+  },
+  {
+    "id": 5,
+    "mes": "Mayo",
+    "categoria": "Accesorios",
+    "ventas": 2500,
+    "unidades": 15
+  },
+  {
+    "id": 6,
+    "mes": "Junio",
+    "categoria": "Tecnología",
+    "ventas": 3500,
+    "unidades": 15
+  }
+]
