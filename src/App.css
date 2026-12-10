@@ -79,3 +79,64 @@ th {
     grid-template-columns: 1fr;
   }
 }
+
+
+/* Panel de integración con la API */
+.panel-analitico {
+  background: white;
+  padding: 24px;
+  margin-bottom: 28px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px #00000014;
+}
+
+.panel-analitico h2 {
+  color: #172554;
+  margin-top: 0;
+}
+
+.panel-analitico button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.panel-analitico button:hover {
+  background: #1d4ed8;
+}
+
+.panel-analitico button:disabled {
+  background: #94a3b8;
+  cursor: not-allowed;
+}
+
+.mensaje-cargando {
+  color: #2563eb;
+  font-weight: bold;
+  margin-top: 18px;
+}
+
+.mensaje-error {
+  color: #dc2626;
+  background: #fee2e2;
+  padding: 12px;
+  border-radius: 8px;
+  margin-top: 18px;
+}
+
+.resultados-clima {
+  margin-top: 24px;
+}
+
+.resultados-clima h3 {
+  color: #172554;
+}
+
+.resultados-clima > p {
+  margin-top: 18px;
+  color: #475569;
+}

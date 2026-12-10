@@ -1,3 +1,4 @@
+import PanelAnalitico from './components/PanelAnalitico';
 import { useEffect, useState } from 'react';
 import Navbar from './components/Navbar';
 import TarjetaMetrica from './components/TarjetaMetrica';
@@ -31,6 +32,8 @@ function App() {
       <Navbar />
 
       <main className="dashboard">
+         <PanelAnalitico />
+
         <section className="tarjetas">
           <TarjetaMetrica
             titulo="Total de registros"
